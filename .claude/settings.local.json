@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/clementfleury/Perso/IOT/**)",
+      "Bash(npm run:*)"
+    ]
+  }
+}
